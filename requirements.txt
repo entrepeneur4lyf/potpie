@@ -28,7 +28,7 @@ aiohttp==3.11.9
 langchain==0.3.16
 langchain-community==0.3.16
 langchain-core==0.3.32
-langgraph-checkpoint==2.0.10
+langgraph-checkpoint==3.0.0
 langgraph-sdk==0.1.51
 langchain-postgres==0.0.12
 langgraph==0.2.58
