@@ -24,7 +24,7 @@ networkx==3.4.2
 blar-graph==1.1.6
 openai==1.66.3
 uuid6==2024.7.10
-aiohttp==3.11.9
+aiohttp==3.13.3
 langchain==0.3.16
 langchain-community==0.3.16
 langchain-core==0.3.32
